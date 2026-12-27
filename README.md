@@ -39,6 +39,18 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
       <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white">
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/ftilie/resizer">🖼️ Resizer</a></h3>
+      An image resizer that can crop, pad over a blurred backdrop, or use <b>content-aware resizing</b> to add or remove empty space while keeping the subjects intact. It runs a Go seam-carving library (<a href="https://github.com/esimov/caire">caire</a>) as <b>WebAssembly</b> in a web worker, so images never leave the browser.<br><br>
+      <a href="https://ftilie-resizer.vercel.app"><b>Live app →</b></a><br><br>
+      <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white">
+      <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ftilie/pilates-studio-concept">🧘 Terra Pilates: Studio Concept</a></h3>
       A marketing site and <b>admin console</b> for a boutique studio: a booking wizard, timetable, pricing, and an analytics dashboard. Every change goes through validated server actions, and storage sits behind a repository layer so it can move to Supabase without UI changes.<br><br>
       <a href="https://terra-pilates-concept.vercel.app"><b>Live demo →</b></a><br><br>
@@ -47,8 +59,6 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
       <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
       <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white">
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ftilie/advanced-driving-assistant">🚗 Advanced Driving Assistant (ADAS)</a></h3>
       My master's dissertation: a driver-assistance prototype for <b>lane detection</b>, <b>road-user detection</b> (cars, pedestrians, cyclists) and <b>traffic-sign detection</b>. It compares HOG + SVM, AlexNet and a fine-tuned Faster R-CNN (ResNet-50 + FPN).<br><br>
@@ -57,6 +67,8 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ftilie/cli-mcp-chatbot">🤖 MCP Chatbot</a></h3>
       A command-line chatbot powered by Claude, with a custom <b>MCP server and client</b>. The server exposes document tools, resources and prompts. The CLI supports <code>@</code> document mentions and <code>/</code> commands with autocompletion. Built for Anthropic's MCP certification.<br><br>
@@ -64,8 +76,6 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
       <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white">
       <img src="https://img.shields.io/badge/MCP-191919?style=flat-square&logo=anthropic&logoColor=white">
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ftilie/go-booking-api">🎟️ Go Event Booking API</a></h3>
       A REST API for event bookings with user authentication, full CRUD for events and registrations, middleware, and a test suite.<br><br>
@@ -73,7 +83,9 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
       <img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=gin&logoColor=white">
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/ftilie/go-grpc-server-calculator">🧮 Go gRPC Calculator</a></h3>
       An experiment in client-server architecture with <b>gRPC and Protocol Buffers</b>: arithmetic, prime decomposition, averaging and max-tracking services, with code generation through Make and debugging with Evans.<br><br>
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
