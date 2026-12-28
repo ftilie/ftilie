@@ -33,7 +33,7 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
     <td width="50%" valign="top">
       <h3><a href="https://plan-it.ro">✈️ plan-it.ro</a></h3>
       A responsive event and trip planning web app that brings scheduling, expense tracking, maps and <b>AI-assisted recommendations</b> together for planning day-by-day itineraries.<br><br>
-      <a href="https://plan-it.ro"><b>Live site →</b></a><br><br>
+      <a href="https://plan-it.ro"><b>Live app →</b></a><br><br>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
       <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white">
