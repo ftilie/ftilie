@@ -51,13 +51,13 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ftilie/pilates-studio-concept">🧘 Terra Pilates: Studio Concept</a></h3>
-      A marketing site and <b>admin console</b> for a boutique studio: a booking wizard, timetable, pricing, and an analytics dashboard. Every change goes through validated server actions, and storage sits behind a repository layer so it can move to Supabase without UI changes.<br><br>
-      <a href="https://terra-pilates-concept.vercel.app"><b>Live demo →</b></a><br><br>
-      <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black">
-      <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
-      <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white">
+      <h3><a href="https://github.com/ftilie/cubik">🧊 Cubik</a></h3>
+      A 3D Rubik's Cube playground that <b>scans a real cube with the camera</b> and shows how to solve it in <b>22 moves or fewer</b>. Scanning and solving run entirely in the browser.<br><br>
+      <a href="https://ftilie-cubik.vercel.app/"><b>Live app →</b></a><br><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
+      <img src="https://img.shields.io/badge/Web_Workers-F7DF1E?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ftilie/advanced-driving-assistant">🚗 Advanced Driving Assistant (ADAS)</a></h3>
