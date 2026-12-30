@@ -102,7 +102,7 @@ I hold an **M.S. in Intelligent Systems and Artificial Vision** (magna cum laude
 | [react-stepper](https://github.com/ftilie/react-stepper) | Animated, highly customizable stepper for multi-step forms and onboarding flows (React, TypeScript, Framer Motion) |
 | [theme-switch](https://github.com/ftilie/theme-switch) | Light/dark theme switch for MUI apps, with the user's choice saved in localStorage |
 | [event-planner-components](https://github.com/ftilie/event-planner-components) | Shared base components for the EventPlanner app (Next.js, MUI) |
-| [ftilie-portfolio-2024](https://github.com/ftilie/ftilie-portfolio-2024) | My developer portfolio (React, Vite), deployed to Firebase through GitHub Actions |
+| [ftilie-portfolio](https://github.com/ftilie/ftilie-portfolio-2026) | My developer portfolio (Next.js, TypeScript, MUI, Tailwind CSS), deployed to Vercel |
 
 ---
 
